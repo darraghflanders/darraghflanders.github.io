@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Solid Phase Synthesis of Antimicrobial Peptides — Moby Shih &amp; Darragh Flanders.">
+<meta name="theme-color" content="#0a2a43">
+<title>Solid Phase Synthesis of Antimicrobial Peptides | Darragh Flanders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="spps">
+
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="Darragh Flanders, home">DF<span>.</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#home" data-nav="home">Home</a>
+
+      <!-- The dropdown lists are filled in automatically from projects.js -->
+      <div class="has-sub" data-section="research">
+        <a href="index.html#research" data-nav="research" aria-current="true">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Show research projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-research"></ul>
+      </div>
+
+      <div class="has-sub" data-section="projects">
+        <a href="index.html#projects" data-nav="projects">Projects</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-projects" aria-label="Show projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-projects"></ul>
+      </div>
+
+      <a href="cv.html" data-nav="cv">CV</a>
+      <a href="mailto:darragh.flanders@gmail.com">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap section paper-page">
+  <article class="journal-paper">
+    <div class="detail-header">
+      <h1>Solid Phase Synthesis of Antimicrobial Peptides</h1>
+      <p class="paper-author">Moby Shih &amp; Darragh Flanders</p>
+      <p class="paper-meta">CHEM110BL: Organic Chemistry Lab &middot; Professor Vazquez &middot; May 6, 2026</p>
+    </div>
+
+    <div class="paper-columns">
+      <h2 class="paper-h2">INTRODUCTION</h2>
+      <p>Antibiotic-resistant bacteria have become an escalating concern in modern medicine, driven by the widespread use of s and creating an urgent demand for novel antimicrobial agents (Llor, 2013). Antimicrobial peptides (AMPs) are common examples of such agents. AMPs are short, cationic, and amphipathic sequences of amino acids whose antimicrobial activity is attributed to their ability to disrupt bacterial cell membranes through interactions with negatively charged phospholipid bilayers, ultimately leading to cell death (Hancock, 2006). The properties of an AMP, including charge, hydrophobicity, and secondary structures, can determine its potency and selectivity, making development of new peptide sequences’ designs viable.</p>
+
+      <p>The predominant method for synthesizing peptides in the laboratory is solid phase peptide synthesis (SPPS) (Merrifield, 1969). In SPPS, the peptide chain is assembled stepwise on an insoluble polymeric support, allowing excess reagents and byproducts to be removed by filtration between each coupling step. This experiment employs Fmoc-based SPPS on a Tentagel rink amide resin to synthesize a custom-designed hexapeptide and evaluate its antimicrobial activity. First, Fmoc deprotection of the resin-bound amine using 20% piperidine in DMF, which proceeds via a base-mediated E1cB reaction to expose the free amine and a dibenzofulvene byproduct (Figure 1). Then, the amino acid coupling is mediated by HBTU and DIEA where HBTU activates the carboxylate of the incoming amino acid as an OBt ester intermediate that reacts with the free amine to form the peptide bond (Figure 2). And lastly, solvent washes are finalized to remove excess reagents before the next cycle.</p>
+
+      <figure class="paper-fig">
+        <img src="images/spps-paper/mech-1.png" alt="Figure 1. Fmoc deprotection mechanism with piperidine via E1cB elimination." loading="lazy">
+        <figcaption>Figure 1. Fmoc deprotection mechanism with piperidine via E1cB elimination. The figure was generated using ChemDraw software.</figcaption>
+      </figure>
+
+      <figure class="paper-fig">
+        <img src="images/spps-paper/mech-2.png" alt="Figure 2. HBTU-mediated amino acid coupling mechanism showing OBt ester intermediate and amide bond formation." loading="lazy">
+        <figcaption>Figure 2. HBTU-mediated amino acid coupling mechanism showing OBt ester intermediate and amide bond formation. The figure was generated using ChemDraw software.</figcaption>
+      </figure>
+
+      <figure class="paper-fig">
+        <img src="images/spps-paper/mech-3.png" alt="Figure 3. TFA cleavage mechanism with simultaneous side-chain deprotection." loading="lazy">
+        <figcaption>Figure 3. TFA cleavage mechanism with simultaneous side-chain deprotection. The figure was generated using ChemDraw software.</figcaption>
+      </figure>
+
+      <p>Following the assembly of the full hexapeptide sequence, a final Fmoc deprotection is performed and the peptide is cleaved from the resin by treatment with 95% trifluoroacetic acid (TFA). This acidic cleavage removes acid-labile side-chain protecting groups (Boc, t-Bu, and Trt) and yields the peptide as a C-terminal amide TFA salt due to the rink amide linker of the resin (Figure 3). The success of each coupling step is monitored using the Kaiser test.The ninhydrin reacts with uncoupled free amines to produce a dark blue color, while fully coupled resin beads remain colorless (Kaiser, 1970). The synthesized peptide is subsequently confirmed by liquid chromatography-mass spectrometry (LC-MS), and antimicrobial activity is evaluated through a bioassay against bacterial strains.</p>
+
+      <p>This study aims to synthesize a custom-designed hexapeptide via SPPS and evaluate its antimicrobial activity. Our designed hexapeptide sequence from N to C terminus is Ornithine - Tryptophan - D-Phenylalanine - Leucine - D-Phenylalanine – D-Lysine. Positively charged residues, Ornithine and Lysine, were placed at positions 1 and 6 to improve solubility and prevent aggregation, while hydrophobic residues were placed at positions 2 and 5 to stabilize the peptide's secondary structure (Maynard, 2014). This design principle is consistent with known β-sheet promoting sequences. We hypothesize that this arrangement of cationic and hydrophobic residues will exhibit measurable antimicrobial activity by disrupting the character of the bacterial cell membrane.</p>
+
+      <h2 class="paper-h2">MATERIAL AND METHODS (SPPS)</h2>
+
+      <h3 class="paper-h3">Pre-Synthesis Washes and Resin Loading</h3>
+      <p>125 mg of Tentagel Rink amide resin was loaded into a plastic column. The resin was washed three times with 1 mL dichloromethane (DCM) and three times with 1 mL dimethylformamide (DMF), with each wash removed via vacuum filtration.</p>
+
+      <h3 class="paper-h3">Fmoc Deprotection</h3>
+      <p>The Fmoc protecting group was removed by washing the resin three times with 1 mL of 20% piperidine in DMF, with each wash lasting two minutes and periodic shaking. The resin was then washed three times with 1 mL DMF to remove residual piperidine.</p>
+
+      <h3 class="paper-h3">Amino Acid Coupling — Week 1 (D-Lys and D-Phe)</h3>
+      <p>For each coupling, four equivalents of the desired amino acid, four equivalents of HBTU, and 1 mL of DIEA in DMF (8 equivalents) were combined to form the coupling mixture. D-Lys was coupled first, representing the C-terminus of the peptide. The mixture was added to the resin column, sealed with parafilm, and placed in a 65 °C water bath for 20 minutes. After coupling, the resin was washed four times with 1 mL DMF and dried. Coupling success was assessed via Kaiser test: a small amount of resin was combined with 3 drops of each Kaiser solution in a microcentrifuge tube and heated at 95 °C for 5 minutes. Clear beads indicated successful coupling; dark blue beads indicated failure. The resin was dried with airflow, sealed with parafilm, and stored in the refrigerator.</p>
+
+      <h3 class="paper-h3">Amino Acid Coupling — Week 2 (L-Leu, D-Phe, D-Trp, and L-Orn)</h3>
+      <p>The deprotection, coupling, and Kaiser test sequence was repeated for all remaining amino acids. L-Leu, D-Phe, D-Trp, and L-Orn were added using the same conditions described above. The resin was dried with airflow, sealed with parafilm, and stored in the refrigerator.</p>
+
+      <h3 class="paper-h3">Pre-Cleavage Washes — Week 3</h3>
+      <p>The terminal Fmoc group was removed with three washes of 1 mL 20% piperidine in DMF for 2 minutes each, with periodic shaking. The resin was then washed sequentially with DMF (3 × 1 mL), methanol (1 × 1 mL), DMF (3 × 1 mL), and DCM (4 × 1 mL).</p>
+
+      <h3 class="paper-h3">Cleavage</h3>
+      <p>Peptide cleavage was carried out by adding 1 mL of 95% aqueous trifluoroacetic acid (TFA) to the resin for 90 minutes. The cleaved peptide solution was collected by vacuum filtration, and the resin was washed an additional four times with 1 mL of 95% TFA. The combined filtrate was transferred to a pre-weighed 50 mL round-bottom flask and concentrated by rotary evaporation until a solid or oily peptide residue remained. The mass of crude peptide was determined by subtracting the tare weight of the flask.</p>
+
+      <h3 class="paper-h3">Peptide Analysis and Antimicrobial Assay Preparation</h3>
+      <p>The peptide residue was dissolved in 0.1% TFA in acetonitrile to a concentration of 10 mg/mL. 50 µL of this stock solution was then transferred to an LC-MS crimp vial and diluted to 1 mL with additional acetonitrile solution. The remaining stock solution was placed in a labeled microcentrifuge tube for the antimicrobial bioassay. Both samples were labeled with assigned code (MPEP3). LC-MS chromatograms, mass spectra, and bioassay results were subsequently provided by the instructors.</p>
+
+      <figure class="paper-table-wrap">
+        <figcaption class="paper-table-cap">Table 1. Reagents Used</figcaption>
+        <div class="paper-table-scroll">
+          <table class="paper-table">
+            <thead>
+              <tr>
+                <th>Compounds</th>
+                <th>Structure</th>
+                <th>Molecular Weight (g/mol)</th>
+                <th>Melting Point (°C)</th>
+                <th>Density (g/cm³)</th>
+                <th>Quantity Used</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>L-Ornithine</td><td><img class="chem-struct" src="images/spps-paper/struct-p5-1.png" alt="L-Ornithine structure" loading="lazy"></td><td>132.16</td><td>~233</td><td>1.10</td><td>52.267mg</td></tr>
+              <tr><td>D-Tryptophan</td><td><img class="chem-struct" src="images/spps-paper/struct-p5-2.png" alt="D-Tryptophan structure" loading="lazy"></td><td>204.23</td><td>282 - 285</td><td>1.34</td><td>44.5mg</td></tr>
+              <tr><td>D-Phenylalanine</td><td><img class="chem-struct" src="images/spps-paper/struct-p5-3.png" alt="D-Phenylalanine structure" loading="lazy"></td><td>165.19</td><td>273 - 284</td><td>1.29</td><td>44.5mg</td></tr>
+              <tr><td>L-Leucine</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-1.png" alt="L-Leucine structure" loading="lazy"></td><td>131.17</td><td>293</td><td>1.29</td><td>40.6mg</td></tr>
+              <tr><td>D-Lysine</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-2.png" alt="D-Lysine structure" loading="lazy"></td><td>146.19</td><td>~224</td><td>1.13</td><td>53mg</td></tr>
+              <tr><td>HBTU</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-3.png" alt="HBTU structure" loading="lazy"></td><td>379.25</td><td>200</td><td>—</td><td>43mg</td></tr>
+              <tr><td>DMF</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-4.png" alt="DMF structure" loading="lazy"></td><td>73.09</td><td>-61</td><td>0.95</td><td>3 x 1mL each wash</td></tr>
+              <tr><td>DCM</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-5.png" alt="DCM structure" loading="lazy"></td><td>84.93</td><td>-96.7</td><td>1.33</td><td>3 x 1mL each wash</td></tr>
+              <tr><td>DIEA (in DMF)</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-6.png" alt="DIEA structure" loading="lazy"></td><td>129.25</td><td>—</td><td>—</td><td>1mL</td></tr>
+              <tr><td>Piperidine (20% in DMF)</td><td><img class="chem-struct" src="images/spps-paper/struct-p6-7.png" alt="Piperidine in DMF structure" loading="lazy"></td><td>158.24</td><td>-9</td><td>0.826</td><td>4 x 1mL</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+
+      <h2 class="paper-h2">SAMPLE CALCULATIONS</h2>
+      <p>1 equiv. = 0.02875 mol.<br>
+      4 equiv. of HBTU and 4 equiv. of each desired amino acids is needed for the coupling process.<br>
+      0.02875mol × 4 equiv. × 1/1000 × MW of reagent = reagent need for coupling in mg.<br>
+      E.g. HBTU MW = 379.25g/mol<br>
+      0.02875mol × 4 equiv. × 379.25 of reagent = 43.61mg ≈ 0.04361g.</p>
+
+      <h2 class="paper-h2">DATA AND RESULTS</h2>
+
+      <figure class="paper-fig">
+        <img src="images/spps-paper/lcms-1.png" alt="Figure 1. LCMS Graph." loading="lazy">
+        <figcaption>Figure 1. LCMS Graph.</figcaption>
+      </figure>
+
+      <figure class="paper-table-wrap">
+        <figcaption class="paper-table-cap">Table 1 Relevant Retention Times and Molecular Weights from LCMS.</figcaption>
+        <div class="paper-table-scroll">
+          <table class="paper-table">
+            <thead>
+              <tr><th>Retention Time (m/s)</th><th>Molecular Weight</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1.534</td><td>174.25</td></tr>
+              <tr><td>1.818</td><td>335.25</td></tr>
+              <tr><td>4.833</td><td>510.55</td></tr>
+              <tr><td>5.055</td><td>510.33</td></tr>
+              <tr><td>5.984</td><td>320.15</td></tr>
+              <tr><td>7.079</td><td>292.05</td></tr>
+              <tr><td>8.206</td><td>183.10</td></tr>
+              <tr><td>8.277</td><td>183.15</td></tr>
+              <tr><td>8.387</td><td>183.15</td></tr>
+              <tr><td>9.324</td><td>243.20</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
+
+      <figure class="paper-fig">
+        <img src="images/spps-paper/bioassay-1.png" alt="Figure 2. Bioassay Chart plotting Concentration (ug/mL) of Hexapeptide versus OD600." loading="lazy">
+        <figcaption>Figure 2. Bioassay Chart plotting Concentration (ug/mL) of Hexapeptide versus OD600.</figcaption>
+      </figure>
+
+      <h2 class="paper-h2">DISCUSSION</h2>
+      <p>Firstly, looking at our LCMS data in Table 1 the highest value for our molecular weight is 510.55, which we can identify as the parent compound for this peak. Using our target hexapeptide that we constructed (O-w-f-L-f-k, Uppercase = L, Lowercase = D) and targeting possible deletion sequences, we found no theoretical masses that matched 510.55. This suggests that this dominant signal may be an unidentified synthesis byproduct caused by improper and impure synthesis of our wanted peptide chain. However, when looking at secondary Molecular Weight values within the same peak reveals a highly significant signal at 427.70. Our target hexapeptide has a theoretical monoisotopic mas of 853.5 Da, which is expected to become doubly protonated [M+2H]2+, resulting in a theoretical molecular weight of 427.75. This theoretical value extremely close to the observed value of 427.70, telling us that although the sample may be impure it was synthesized.</p>
+
+      <p>Secondly, when looking at the bioassay results if the solution has a lower absorbance rate, this means that more E Coli were treated because the light is being infracted by less bacteria cells and vice versa. Therefore, when looking at the bioassay in Figure 2, Streptomycin works as our positive control, killing all the E Coli cells to unsure no issues with the E Coli, shown by the points in yellow all having a very low absorbance value. In addition, the acetonitrile is tested against the E Coli as a negative control to insure no issues with our solvent. The acetonitrile should not have any effect against the E Coli cells, which also holds true in Figure 2 represented by the red points all having relatively high absorbance values. Our peptide solution showed to be rather ineffective against these E Coli cells, with most of the data points being very close to or at the level of the acetonitrile runs, shown by the blue points. However, there is slight positive correlation between the concentration of our hexapeptide and its effectiveness against the E Coli cells, as there does seem to be a bit of resistance to the E Coli starting at around 100 ug/mL of our hexapeptide. This could relate to the LCMS data that showed our hexapeptide being impure because of the molecular weight values of 510.55 versus 427.70.</p>
+
+      <h2 class="paper-h2">CONCLUSION</h2>
+      <p>This experiment demonstrated the process of Fmoc-based solid phase peptide synthesis (SPPS) and antimicrobial evaluation by synthesizing a custom hexapeptide (Orn-Trp-D-Phe-Leu-D-Phe-D-Lys) designed to exhibit membrane-disrupting. The Kaiser test confirmed successful coupling at each step, providing real-time verification of amine deprotection and amide bond formation throughout the multi-week synthesis. LC-MS analysis of the crude product revealed a dominant signal with a molecular weight of 510.55 Da. However, a secondary signal at 427.70 Da was identified as highly significant, corresponding closely to the theoretical doubly-protonated species [M+2H]2+ of the target hexapeptide at 427.75 Da, confirming that the peptide was synthesized despite the presence of impurities. The antimicrobial biassay against E. coli showed that the hexapeptide performed poorly relative to the streptomycin positive control, with absorbance values at OD600 remaining close to those of the acetonitrile negative control across most concentrations. Nevertheless, a reduction in bacterial growth was observed at concentrations approaching 100 ug/mL, suggesting weak activity that may be attributable to the low purity of the sample rather than an inherent lack of antimicrobial potency. All together, these results highlight that sequence design alone is insufficient to guarantee activity-purity and underscore that each synthetic step in SPPS must be carefully optimized and monitored to obtain a product suitable for biological evaluation.</p>
+
+      <h2 class="paper-h2">AUTHOR CONTRIBUTIONS</h2>
+      <p>Moby and Darragh both participated fully and equally in the experimental work, conducting all laboratory procedures together over the course of the multi-week synthesis. For the written report, Moby authored the Introduction, Materials and Methods, and Conclusion sections, while Darragh authored the Results and Discussion sections. The report was subsequently reviewed by both authors to ensure cohesion and consistency across all sections.</p>
+
+      <h2 class="paper-h2">REFERENCES:</h2>
+      <ol class="paper-refs">
+        <li>Hancock, Robert E. W., &amp; Sahl, Hans-Georg (2006). Antimicrobial and host-defense peptides as new anti-infective therapeutic strategies. Nature Biotechnology, 24(12), 1551–1557. https://doi.org/10.1038/nbt1267</li>
+        <li>Kaiser, Edward, Colescott, R. L., Bossinger, C. D., &amp; Cook, P. I. (1970). Color test for detection of free terminal amino groups in the solid-phase synthesis of peptides. Analytical Biochemistry, 34(2), 595–598. https://doi.org/10.1016/0003-2697(70)90146-6</li>
+        <li>Llor, Carl, &amp; Bjerrum, Lars (2014). Antimicrobial resistance: Risk associated with antibiotic overuse and initiatives to reduce the problem. Therapeutic Advances in Drug Safety, 5(6), 229–241. https://doi.org/10.1177/2042098614554919</li>
+        <li>Maynard, Samuel J., Almeida, A. M., Yoshimi, Y., &amp; Gellman, Samuel H. (2014). New charge-bearing amino acid residues that promote β-sheet secondary structure. Journal of the American Chemical Society, 136(47), 16683–16688. https://doi.org/10.1021/ja510265e</li>
+        <li>Merrifield, Robert B. (1969). Solid-phase peptide synthesis. *Advances in Enzymology and Related Areas of Molecular Biology, 32, 221–296. https://doi.org/10.1002/9780470122778.ch6</li>
+        <li>Sharma, R. K., Sundriyal, S., Wangoo, N., Tegge, W., &amp; Jain, R. (2010). New antimicrobial hexapeptides: Synthesis, antimicrobial activities, cytotoxicity, and mechanistic studies. ChemMedChem, 5(1), 86–95. https://doi.org/10.1002/cmdc.200900330</li>
+      </ol>
+    </div>
+  </article>
+
+  <div class="explore">
+    <p class="eyebrow">KEEP EXPLORING</p>
+    <div class="actions">
+      <a class="button secondary" href="index.html#projects">Projects ↗</a>
+      <a class="button secondary" href="cv.html">CV ↗</a>
+      <a class="button secondary" href="mailto:darragh.flanders@gmail.com">Contact ↗</a>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

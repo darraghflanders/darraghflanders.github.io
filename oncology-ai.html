@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Precision Oncology Drug-Response Model — Multimodal PyTorch and RDKit deep neural network trained on 242,035 GDSC measurements.">
+<meta name="theme-color" content="#0a2a43">
+<title>Precision Oncology Drug-Response Model | Darragh Flanders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="oncology-ai">
+
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="Darragh Flanders, home">DF<span>.</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#home" data-nav="home">Home</a>
+
+      <!-- The dropdown lists are filled in automatically from projects.js -->
+      <div class="has-sub" data-section="research">
+        <a href="index.html#research" data-nav="research">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Show research projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-research"></ul>
+      </div>
+
+      <div class="has-sub" data-section="projects">
+        <a href="index.html#projects" data-nav="projects" aria-current="true">Projects</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-projects" aria-label="Show projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-projects"></ul>
+      </div>
+
+      <a href="cv.html" data-nav="cv">CV</a>
+      <a href="mailto:darragh.flanders@gmail.com">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap section case-page">
+  <div class="detail-header ai-header">
+    <div>
+      <h1>Precision Oncology Drug-Response Model</h1>
+    </div>
+
+  </div>
+
+  <!-- At-a-Glance Metrics -->
+  <section class="case-metrics" aria-label="Model snapshot">
+    <div class="metric-card">
+      <small>TRAINING DATASET</small>
+      <strong>242,035</strong>
+      <span>In vitro GDSC drug-response points</span>
+    </div>
+    <div class="metric-card">
+      <small>VALIDATION ERROR</small>
+      <strong>2.29 MSE</strong>
+      <span>Against lab-tested LN_IC50 scores</span>
+    </div>
+    <div class="metric-card">
+      <small>GENOMIC INPUT</small>
+      <strong>256-Gene</strong>
+      <span>Integrated cancer mutation matrix</span>
+    </div>
+    <div class="metric-card">
+      <small>DEPLOYMENT</small>
+      <strong>Live App</strong>
+      <span>Interactive Streamlit simulator</span>
+    </div>
+  </section>
+
+  <!-- Section 1: Problem & Motivation -->
+  <section class="case-section">
+    <p class="eyebrow">01 / MOTIVATION</p>
+    <h2>Predicting how tumor mutations shape drug sensitivity</h2>
+    <div class="case-two-col">
+      <div>
+        <p>Cancer therapies rarely perform uniformly across patients: single driver mutations such as <strong>BRAF-V600E</strong> or <strong>KRAS</strong> can dramatically shift whether a tumor responds to a given compound or resists it. Testing every drug–mutation combination at the bench is slow and expensive.</p>
+        <p>I built this project to bridge molecular oncology and machine learning—creating an end-to-end regression pipeline that predicts quantitative drug sensitivity (<strong>LN_IC50</strong>) directly from a tumor’s mutation profile and a drug’s chemical structure, then exposing it in a live web interface for rapid <em>in silico</em> exploration.</p>
+      </div>
+      <div class="case-callout">
+        <h3>Key capabilities</h3>
+        <ul>
+          <li><strong>Mutation-aware screening:</strong> Evaluates how specific oncogenic mutations (including BRAF-V600E and KRAS) alter predicted drug potency.</li>
+          <li><strong>Multimodal fusion:</strong> Combines chemical representations generated via RDKit with a 256-gene binary mutation matrix in PyTorch.</li>
+          <li><strong>In silico intervention:</strong> Lets users interactively simulate drug–mutation pairs in real time through a deployed Streamlit web app.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Multimodal Architecture -->
+  <section class="case-section">
+    <p class="eyebrow">02 / MODEL ARCHITECTURE</p>
+    <h2>Fusing chemical structure with genomic context</h2>
+    <div class="ai-pipeline">
+      <div class="ai-node">
+        <span class="ai-step">INPUT 01 · GENOMICS</span>
+        <h3>256-Gene Mutation Matrix</h3>
+        <p>Encodes cancer cell-line mutation status across 256 oncology-relevant genes (e.g., BRAF-V600E, KRAS) from the GDSC benchmark.</p>
+      </div>
+      <div class="ai-node">
+        <span class="ai-step">INPUT 02 · CHEMISTRY</span>
+        <h3>RDKit Molecular Featurization</h3>
+        <p>Converts small-molecule drug structures into machine-readable chemical descriptors and fingerprints for neural processing.</p>
+      </div>
+      <div class="ai-node ai-node-accent">
+        <span class="ai-step">MODEL · PYTORCH</span>
+        <h3>Multimodal Deep Neural Network</h3>
+        <p>Jointly learns nonlinear interactions between drug chemistry and tumor genetics to regress continuous <strong>LN_IC50</strong> sensitivity scores.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Validation & Interactive Simulator -->
+  <section class="case-section">
+    <p class="eyebrow">03 / VALIDATION &amp; LIVE SIMULATOR</p>
+    <h2>Validated on 242,035 in vitro GDSC measurements</h2>
+    <div class="case-cards-two">
+      <article class="case-card">
+        <h3>Dataset &amp; Performance</h3>
+        <p>Trained and validated on <strong>242,035 in vitro drug-sensitivity data points</strong> from the Genomics of Drug Sensitivity in Cancer (GDSC) dataset, achieving a <strong>Mean Squared Error (MSE) of 2.29</strong> against experimentally measured LN_IC50 scores.</p>
+        <p>All outputs are computational research estimates intended for hypothesis generation and exploration, not clinical guidance.</p>
+      </article>
+      <article class="case-card ai-launch-card">
+        <h3>Try the live Streamlit simulator</h3>
+        <p>Select target mutations and candidate drugs to generate real-time predicted LN_IC50 scores directly in your browser.</p>
+        <div class="actions">
+          <a class="button" href="https://cancer-precision-oncology-dflanders727.streamlit.app/" target="_blank" rel="noopener">Open Live App ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section class="case-section">
+    <p class="eyebrow">04 / TECHNICAL STACK</p>
+    <ul class="chips">
+      <li>Python</li>
+      <li>PyTorch</li>
+      <li>RDKit</li>
+      <li>Deep Learning</li>
+      <li>Streamlit</li>
+      <li>GDSC Dataset</li>
+      <li>Cancer Genomics</li>
+      <li>Regression Modeling</li>
+    </ul>
+  </section>
+
+  <div class="explore">
+    <p class="eyebrow">KEEP EXPLORING</p>
+    <div class="actions">
+      <a class="button secondary" href="index.html#research">Research ↗</a>
+      <a class="button secondary" href="cv.html">CV ↗</a>
+      <a class="button secondary" href="mailto:darragh.flanders@gmail.com">Contact ↗</a>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Curriculum Vitae of Darragh A. Flanders — Molecular Biology at Pomona College, protein engineering, computational oncology, and athletics.">
+<meta name="theme-color" content="#0a2a43">
+<title>CV | Darragh Flanders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="cv">
+
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="Darragh Flanders, home">DF<span>.</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#home" data-nav="home">Home</a>
+
+      <!-- The dropdown lists are filled in automatically from projects.js -->
+      <div class="has-sub" data-section="research">
+        <a href="index.html#research" data-nav="research">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Show research projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-research"></ul>
+      </div>
+
+      <div class="has-sub" data-section="projects">
+        <a href="index.html#projects" data-nav="projects">Projects</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-projects" aria-label="Show projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-projects"></ul>
+      </div>
+
+      <a href="cv.html" data-nav="cv" aria-current="page">CV</a>
+      <a href="mailto:darragh.flanders@gmail.com">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="wrap cv-hero">
+    <h1>Darragh A. Flanders<span>.</span></h1>
+    <p class="cv-tagline">Molecular Biology &middot; Protein Engineering &middot; Computational Oncology &middot; Claremont, CA</p>
+    <div class="cv-pills">
+      <a class="cv-pill cv-pill-primary" href="mailto:darragh.flanders@gmail.com">Email Me ↗</a>
+      <a class="cv-pill" href="sms:+13109135969">310-913-5969</a>
+      <a class="cv-pill" href="https://www.linkedin.com/in/darraghflanders/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </section>
+
+  <div class="wrap cv-body">
+
+    <!-- RESEARCH & PROJECTS -->
+    <section class="cv-band">
+      <div class="cv-rail">
+        <p class="eyebrow">RESEARCH &amp;<br>PROJECTS</p>
+      </div>
+      <div class="cv-entries">
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">SEP 2026 – PRESENT</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2>Undergraduate Research Assistant</h2>
+          <p class="cv-org">Sazinsky Lab &middot; Pomona College</p>
+          <ul class="cv-bullets">
+            <li>Supported thermostability and pH-stability characterization of <em>Aspergillus niger</em> proteins across multiple purification cycles by executing DNA and protein purifications alongside senior researchers.</li>
+            <li>Identified candidate stabilizing mutations for pH and thermal tolerance by analyzing <em>A. niger</em> protein structures in PyMOL.</li>
+          </ul>
+          <ul class="cv-tags"><li>DNA &amp; Protein Purification</li><li>PyMOL</li><li>Structural Biology</li></ul>
+        </article>
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">AUG 2026 – DEC 2026</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2><a href="egfp.html">Site-Directed Mutagenesis and Expression of H148Q EGFP ↗</a></h2>
+          <p class="cv-org">Biochemistry Research &middot; Pomona College</p>
+          <ul class="cv-bullets">
+            <li>Confirmed and purified 1.52 mg of H148Q EGFP (~85–95% purity; Bradford R² = 0.9834) by executing QuikChange PCR, Sanger sequencing, BL21(DE3) expression, Ni-affinity chromatography, and SDS-PAGE.</li>
+            <li>Identified a ~7-fold fluorescence drop (122.8 vs. 871.9 a.u.) and 2.9→5.9 Å residue shift by pairing PyMOL modeling with concentration-matched fluorimetry and 0–200 mM NaCl quenching assays.</li>
+          </ul>
+          <ul class="cv-tags"><li>QuikChange PCR</li><li>Ni-NTA Purification</li><li>SDS-PAGE</li><li>Fluorimetry</li></ul>
+        </article>
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">JUN – AUG 2026</span>
+            <span class="cv-loc">INDEPENDENT</span>
+          </div>
+          <h2><a href="oncology-ai.html">Precision Oncology Drug-Response Model ↗</a></h2>
+          <p class="cv-org">Computational Oncology &middot; PyTorch, RDKit, Streamlit</p>
+          <ul class="cv-bullets">
+            <li>Predicted drug efficacy across cancer mutations (e.g., BRAF-V600E, KRAS) by engineering a PyTorch/RDKit multimodal deep neural network integrating a 256-gene mutation matrix and live Streamlit simulator.</li>
+            <li>Achieved a 2.29 MSE against lab-tested LN_IC50 scores by training and validating the regression model on 242,035 in vitro GDSC drug-response data points.</li>
+          </ul>
+          <ul class="cv-tags"><li>PyTorch</li><li>RDKit</li><li>Deep Learning</li><li>Streamlit</li><li>GDSC</li></ul>
+        </article>
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">MAY 2026</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2><a href="spps.html">Solid Phase Synthesis of Antimicrobial Peptides ↗</a></h2>
+          <p class="cv-org">Organic Chemistry Lab &middot; Pomona College</p>
+          <ul class="cv-bullets">
+            <li>Synthesized a custom 6-residue antimicrobial peptide (Orn-Trp-D-Phe-Leu-D-Phe-D-Lys) via Fmoc SPPS and Kaiser testing.</li>
+            <li>Verified target synthesis (427.70 vs. 427.75 Da [M+2H]²⁺) and weak <em>E. coli</em> inhibition near 100 µg/mL by pairing LC-MS purity analysis with OD600 spectrophotometric bioassays.</li>
+          </ul>
+          <ul class="cv-tags"><li>Fmoc SPPS</li><li>LC-MS</li><li>OD600 Bioassays</li></ul>
+        </article>
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">NOV 2026</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2><a href="ire1.html">IRE1α-RP1: Peptide Inhibitor in the RNase Domain of IRE1α ↗</a></h2>
+          <p class="cv-org">Drugs and Molecular Medicine &middot; Pomona College</p>
+          <ul class="cv-bullets">
+            <li>Designed a 4-amino-acid peptide inhibitor (YDQY) targeting the IRE1α RNase pocket in pancreatic cancer via AlphaFold structural modeling, avoiding reactive aldehyde off-target liability.</li>
+            <li>Modeled a 12–15 year clinical roadmap (2039–2042), $450M R&amp;D budget, nanoparticle delivery strategy, and $75,000 six-month launch pricing.</li>
+          </ul>
+          <ul class="cv-tags"><li>AlphaFold</li><li>Peptide Drug Design</li><li>Clinical Strategy</li></ul>
+        </article>
+
+        <article class="cv-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">MAR 2025</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2><a href="sdh.html">Effects of Varying pH on SDH Enzyme Activity ↗</a></h2>
+          <p class="cv-org">Introductory Cell Biology &middot; Pomona College</p>
+          <ul class="cv-bullets">
+            <li>Characterized SDH pH optima near pH 7.2 (pH 6.2–8.2, triplicate) by running 20 mM succinate spectrophotometric assays.</li>
+            <li>Measured stable kinetics (Vmax 5.3–6.7 nmol/min; Km 2.2–3.2 mM) at pH 6.7–7.7 via Lineweaver-Burk plots.</li>
+          </ul>
+          <ul class="cv-tags"><li>Enzyme Kinetics</li><li>Spectrophotometry</li><li>Lineweaver-Burk</li></ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="cv-band">
+      <div class="cv-rail">
+        <p class="eyebrow">EDUCATION</p>
+      </div>
+      <div class="cv-entries">
+        <article class="cv-entry cv-edu-entry">
+          <div class="cv-entry-top">
+            <span class="cv-date">FALL 2024 — PRESENT</span>
+            <span class="cv-loc">CLAREMONT, CA</span>
+          </div>
+          <h2>Pomona College</h2>
+          <p class="cv-org cv-org-upper">B.A. MOLECULAR BIOLOGY &middot; EXPECTED MAY 2028</p>
+          <div class="cv-edu-rows">
+            <p class="cv-edu-row"><strong>3.79 GPA</strong></p>
+            <p class="cv-edu-row"><strong>Varsity Men’s Water Polo</strong> — 2026 National Champion, 2025 ACWPC First Team All-American, All-SCIAC First Team, 2&times; SCIAC &amp; ACWPC Academic Honors</p>
+            <p class="cv-edu-row cv-coursework"><strong>Relevant Coursework:</strong> Biochemistry, Drugs and Molecular Medicine, Organic Chemistry I &amp; II, Introductory Cell Biology and Chemistry, Introductory Genetics, General Chemistry I &amp; II, Fundamentals of Programming, Intro to Statistics with R.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="cv-band">
+      <div class="cv-rail">
+        <p class="eyebrow">SKILLS</p>
+      </div>
+      <div class="cv-entries">
+        <div class="cv-skills-grid">
+          <div>
+            <h3>Wet Laboratory</h3>
+            <ul class="cv-tags">
+              <li>Recombinant Protein Expression &amp; Purification (Ni-NTA)</li>
+              <li>Site-Directed Mutagenesis</li>
+              <li>PCR</li>
+              <li>SDS-PAGE</li>
+              <li>Bradford Assays</li>
+              <li>Fluorimetry</li>
+              <li>Fmoc SPPS</li>
+              <li>LC-MS</li>
+              <li>Enzyme Kinetics</li>
+              <li>Bacterial Culturing</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Computational &amp; Technical</h3>
+            <ul class="cv-tags">
+              <li>Python (PyTorch, RDKit)</li>
+              <li>R</li>
+              <li>PyMOL</li>
+              <li>AlphaFold</li>
+              <li>Streamlit</li>
+              <li>Molecular Docking</li>
+              <li>Machine Learning</li>
+              <li>Statistical Analysis</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- BIG BLUE CONTACT BANNER AT THE END OF THE PAGE -->
+  <section class="contact-bold" id="contact">
+    <div class="wrap section">
+      <p class="eyebrow">WANT TO TALK ABOUT THE WORK?</p>
+      <a class="giant-email" href="mailto:darragh.flanders@gmail.com">
+        <span>darragh.flanders@gmail.com</span>
+        <span class="arrow" aria-hidden="true">&#8599;</span>
+      </a>
+
+    </div>
+  </section>
+</main>
+
+<footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

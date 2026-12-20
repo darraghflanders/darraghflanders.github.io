@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IRE1α-RP1: Peptide Inhibitor in the RNase Domain of IRE1α — Therapeutic proposal and development breakdown by Eva Chen, Darragh Flanders, and Dhamar Ramirez Gomez.">
+<meta name="theme-color" content="#0a2a43">
+<title>Targeting IRE1α in Pancreatic Cancer (IRE1α-RP1) | Darragh Flanders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="ire1">
+
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="Darragh Flanders, home">DF<span>.</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#home" data-nav="home">Home</a>
+
+      <!-- The dropdown lists are filled in automatically from projects.js -->
+      <div class="has-sub" data-section="research">
+        <a href="index.html#research" data-nav="research">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Show research projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-research"></ul>
+      </div>
+
+      <div class="has-sub" data-section="projects">
+        <a href="index.html#projects" data-nav="projects" aria-current="true">Projects</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-projects" aria-label="Show projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-projects"></ul>
+      </div>
+
+      <a href="cv.html" data-nav="cv">CV</a>
+      <a href="mailto:darragh.flanders@gmail.com">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap section case-page">
+  <div class="detail-header">
+    <h1>IRE1α-RP1: Peptide Inhibitor in the RNase Domain of IRE1α</h1>
+    <p class="paper-author">Eva Chen, Darragh Flanders, Dhamar Ramirez Gomez</p>
+    <p class="paper-meta">BIOL 144-1: Drugs and Molecular Medicine &middot; Prof. Larry Grill &middot; November 30, 2026</p>
+  </div>
+
+  <!-- At-a-Glance Snapshot -->
+  <section class="case-metrics" aria-label="Proposal snapshot">
+    <div class="metric-card">
+      <small>CANDIDATE PEPTIDE</small>
+      <strong>YDQY</strong>
+      <span>4-amino-acid RNase inhibitor</span>
+    </div>
+    <div class="metric-card">
+      <small>PROJECTED TIMELINE</small>
+      <strong>12–15 yrs</strong>
+      <span>Market target: 2039–2042</span>
+    </div>
+    <div class="metric-card">
+      <small>ESTIMATED R&amp;D COST</small>
+      <strong>$450M</strong>
+      <span>Preclinical through FDA approval</span>
+    </div>
+    <div class="metric-card">
+      <small>ESTIMATED PRICING</small>
+      <strong>$75,000</strong>
+      <span>6-month course ($12,500/mo)</span>
+    </div>
+  </section>
+
+  <!-- Section 1: The Clinical & Biological Problem -->
+  <section class="case-section">
+    <p class="eyebrow">01 / DISEASE CONTEXT &amp; TARGET BIOLOGY</p>
+    <h2>Why target IRE1α in pancreatic cancer?</h2>
+    <div class="case-two-col">
+      <div>
+        <p>Pancreatic cancer (PC) is currently the <strong>third leading cause of cancer-related deaths</strong> behind lung and colorectal cancer and is projected to rise to second by 2030. Roughly <strong>55% of cases involve metastasis</strong>, underscoring the aggressive nature of the disease.</p>
+        <p>Because pancreatic tumor cells proliferate rapidly under oncogene activation, tumor suppressor loss, inflammation, and a restrictive tumor microenvironment (TME), unfolded proteins accumulate and trigger severe <strong>endoplasmic reticulum (ER) stress</strong>. To evade apoptosis, cancer cells activate the <strong>unfolded protein response (UPR)</strong> through three transmembrane sensors: ATF6, PERK, and IRE1.</p>
+      </div>
+      <div class="case-callout">
+        <h3>How IRE1α drives survival</h3>
+        <ul>
+          <li><strong>Activation:</strong> Under normal conditions, IRE1 stays monomeric and inactive while bound to GRP78 (BiP). During ER stress, BiP releases, allowing monomers to dimerize and activate the cytosolic RNase domain.</li>
+          <li><strong>XBP1 splicing:</strong> The RNase domain splices an intron from <em>XBP1</em> mRNA, upregulating chaperones, ERAD degradation machinery, and lipid metabolism genes to expand protein-folding capacity.</li>
+          <li><strong>RIDD:</strong> IRE1 also cleaves ER-targeted mRNAs and miRNAs via regulated IRE1-dependent decay to maintain ER homeostasis.</li>
+          <li><strong>Paralogs:</strong> IRE1 exists as IRE1α and IRE1β, with IRE1β known to block IRE1α function.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Limitations of Current Inhibitors -->
+  <section class="case-section">
+    <p class="eyebrow">02 / COMPETITIVE LANDSCAPE</p>
+    <h2>Limitations of existing IRE1α inhibitors</h2>
+    <div class="case-cards-two">
+      <article class="case-card">
+        <h3>Kinase-domain inhibitors</h3>
+        <p>Current Type I and Type II kinase inhibitors target the serine/threonine kinase region of IRE1α, but remain vulnerable to <strong>mixed on-target toxicity</strong> across signaling pathways.</p>
+      </article>
+      <article class="case-card">
+        <h3>Aldehyde-based RNase inhibitors (HAAs)</h3>
+        <p>Noncompetitive small molecules—including MKC8866, MKC9989, MKC3946, 4µ8c, B-109, STF-083010, and clinical candidate ORIN1001—rely on reactive <strong>hydroxy-aryl-aldehyde</strong> groups to form a reversible Schiff base with Lys907. However, liver aldehyde dehydrogenases rapidly metabolize these aldehydes, and reactive aldehydes can bind lysines on unintended proteins, driving off-target effects.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section 3: The Proposed Drug -->
+  <section class="case-section">
+    <p class="eyebrow">03 / PROPOSED THERAPEUTIC</p>
+    <h2>IRE1α-RP1: A selective 4-amino-acid peptide (YDQY)</h2>
+    <p class="case-lead">Rather than relying on reactive aldehyde chemistry, <strong>IRE1α-RP1</strong> is a compact tetrapeptide (<strong>YDQY</strong>) designed to fit directly into the narrow RNase catalytic pocket and physically block cleavage activity.</p>
+
+    <figure class="case-figure">
+      <img src="images/ire1a-target.jpg" alt="Figure 1. IRE1α-RP1 targeting strategy showing luminal, transmembrane, and cytosolic domains and YDQY peptide binding in the RNase pocket." loading="lazy">
+      <figcaption><strong>Figure 1. IRE1α-RP1 targeting strategy.</strong> (A) Crystal structure of the IRE1α dimer during upregulated UPR (PDB: 3P23), showing the luminal (dark blue), transmembrane (light blue), and cytosolic kinase/RNase (light pink) domains, with the orange box marking the targeted pocket. (B) View of IRE1α-RP1 inside the catalytic pocket (Y892, R905, N906, H910, and R902). (C) Peptide tyrosine residues positioned for π–π stacking and hydrogen bonding with H910 (cyan dashed bonds).</figcaption>
+    </figure>
+
+    <div class="case-pillars">
+      <div>
+        <h4>Targeted catalytic pocket</h4>
+        <p>Targets the conserved RNase cleavage residues <strong>Y892, R905, N906, H910, and R902</strong> (with R905 in a less targetable position).</p>
+      </div>
+      <div>
+        <h4>AlphaFold-predicted binding</h4>
+        <p>Simulations show the peptide’s tyrosine residues coordinating selectively with <strong>H910</strong> through favorable π–π stacking and hydrogen bonding between the tyrosine hydroxyl group and imidazole nitrogens.</p>
+      </div>
+      <div>
+        <h4>Dual-entrance blockade</h4>
+        <p>Fits cleanly inside the narrow pocket to block both active-site entrances simultaneously, reducing catalytic cleavage without reactive aldehyde off-target liability.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Development Timeline & Budget -->
+  <section class="case-section">
+    <p class="eyebrow">04 / CLINICAL ROADMAP &amp; R&amp;D BUDGET</p>
+    <h2>12–15 years and ~$450M to FDA approval</h2>
+    <p class="case-intro">Benchmarked against the 13.1-year median oncology clinical timeline (Wong et al.) and the $708M median drug R&amp;D cost (Mulcahy et al., 2025), the proposal maps a staged path to commercialization between <strong>2039 and 2042</strong>.</p>
+
+    <div class="roadmap-table-wrap">
+      <table class="roadmap-table">
+        <thead>
+          <tr>
+            <th>Stage</th>
+            <th>Timeline</th>
+            <th>Allocated Budget</th>
+            <th>Primary Objectives</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Preclinical</strong></td>
+            <td>2–3 years</td>
+            <td>$25M</td>
+            <td>Peptide optimization, nanoparticle delivery research, stability &amp; toxicity studies, in vitro/in vivo pancreatic tumor growth reduction, and manufacturing setup.</td>
+          </tr>
+          <tr>
+            <td><strong>Phase I</strong></td>
+            <td>1–2 years</td>
+            <td>$35M</td>
+            <td>Establish tolerability, safety, dosing, and initial efficacy signals in patients with advanced cancer.</td>
+          </tr>
+          <tr>
+            <td><strong>Phase II</strong></td>
+            <td>2–3 years</td>
+            <td>$70M</td>
+            <td>Evaluate preliminary efficacy in pancreatic ductal adenocarcinoma (PDAC), particularly in combination with existing chemotherapy.</td>
+          </tr>
+          <tr>
+            <td><strong>Phase III</strong></td>
+            <td>3–4 years</td>
+            <td>$200M</td>
+            <td>Large-scale patient recruitment, clinical monitoring, and long-term safety and overall survival comparisons against standard of care.</td>
+          </tr>
+          <tr>
+            <td><strong>NDA &amp; Launch</strong></td>
+            <td>~1 year</td>
+            <td>$45M</td>
+            <td>FDA New Drug Application submission, regulatory review, manufacturing scale-up, and commercial preparation.</td>
+          </tr>
+          <tr class="roadmap-buffer">
+            <td><strong>Contingency Buffer</strong></td>
+            <td>Across program</td>
+            <td>$75M</td>
+            <td>Reserve for unexpected delivery, clinical, or regulatory expenses.</td>
+          </tr>
+          <tr class="roadmap-total">
+            <td><strong>Total Estimate</strong></td>
+            <td><strong>12–15 years</strong></td>
+            <td><strong>$450M</strong></td>
+            <td><strong>Projected commercialization: 2039–2042</strong> (assuming successful progression through all stages).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Section 5: Delivery Strategy & Commercial Pricing -->
+  <section class="case-section">
+    <p class="eyebrow">05 / DELIVERY &amp; COMMERCIALIZATION</p>
+    <h2>Solving peptide delivery &amp; pricing for the clinic</h2>
+    <div class="case-cards-two">
+      <article class="case-card">
+        <h3>Delivery strategy</h3>
+        <p><strong>Oral delivery</strong> is preferred for patient convenience—mirroring oral IRE1α small-molecule candidate ORIN1001—but peptides face enzymatic degradation in the gut and poor bloodstream absorption.</p>
+        <p>To overcome this bottleneck and reach intracellular pancreatic tumor targets, the proposal prioritizes <strong>nanoparticle delivery systems</strong> to shield IRE1α-RP1 and enhance uptake, with <strong>intravenous (IV) administration</strong> as a fallback if oral bioavailability proves insufficient. Solving stable intracellular delivery is also the primary hurdle to qualifying for expedited FDA review pathways.</p>
+      </article>
+      <article class="case-card">
+        <h3>Launch pricing model</h3>
+        <p>Upon approval, IRE1α-RP1 is preliminarily priced at <strong>$75,000 per six-month treatment course ($12,500/month)</strong>.</p>
+        <p>The six-month duration aligns with standard PDAC regimens such as FOLFIRINOX and gemcitabine (Conroy et al.), while the monthly price tracks the $11,755 median U.S. launch cost of oncology drugs (Vokinger et al.). Final pricing remains contingent on dosing, manufacturing costs, survival benefit, insurance coverage, and competing pancreatic cancer therapies.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Works Cited -->
+  <section class="case-refs">
+    <p class="eyebrow">WORKS CITED</p>
+    <ul class="case-refs-list">
+      <li>Babour, Anna, et al. "A Surveillance Pathway Monitors the Fitness of the Endoplasmic Reticulum to Control Its Inheritance." <em>Cell</em>, vol. 142, no. 2, July 2010, pp. 256–69.</li>
+      <li>Chalmers, Fiona, et al. "The Multiple Roles of the Unfolded Protein Response Regulator IRE1α in Cancer." <em>Molecular Carcinogenesis</em>, vol. 58, no. 9, Sept. 2019, pp. 1623–30.</li>
+      <li>Conroy, Thierry, et al. "FOLFIRINOX versus Gemcitabine for Metastatic Pancreatic Cancer." <em>New England Journal of Medicine</em>, vol. 364, no. 19, May 2011, pp. 1817–25.</li>
+      <li>Credle, Joel J., et al. "On the Mechanism of Sensing Unfolded Protein in the Endoplasmic Reticulum." <em>PNAS</em>, vol. 102, no. 52, Dec. 2005, pp. 18773–84.</li>
+      <li>Cross, Benedict C. S., et al. "The Molecular Basis for Selective Inhibition of Unconventional mRNA Splicing by an IRE1-Binding Small Molecule." <em>PNAS</em>, vol. 109, no. 15, Apr. 2012.</li>
+      <li>Gabrail, Nashat Y., et al. "A Phase 1/2 Trial of ORIN1001, a First-in-Class IRE1 Inhibitor, in Patients with Advanced Solid Tumors." <em>Journal of Clinical Oncology</em>, vol. 39, no. 15_suppl, May 2021, p. 3080.</li>
+      <li>Gardner, Brooke M., and Peter Walter. "Unfolded Proteins Are Ire1-Activating Ligands That Directly Induce the Unfolded Protein Response." <em>Science</em>, vol. 333, no. 6051, Sept. 2011, pp. 1891–94.</li>
+      <li>Grootjans, Joep, et al. "The Unfolded Protein Response in Immunity and Inflammation." <em>Nature Reviews Immunology</em>, vol. 16, no. 8, Aug. 2016, pp. 469–84.</li>
+      <li>Karagöz, G. Elif, et al. "An Unfolded Protein-Induced Conformational Switch Activates Mammalian IRE1." <em>eLife</em>, vol. 6, Oct. 2017, p. e30700.</li>
+      <li>Lu, Yanyan, et al. "A Synthetic Biology Approach Identifies the Mammalian UPR RNA Ligase RtcB." <em>Molecular Cell</em>, vol. 55, no. 5, Sept. 2014, pp. 758–70.</li>
+      <li>Lucas, Denise, et al. "IRE1 Is a Promising Therapeutic Target in Pancreatic Cancer." <em>American Journal of Physiology-Cell Physiology</em>, vol. 328, no. 3, Mar. 2025, pp. C806–24.</li>
+      <li>Mulcahy, Andrew, et al. "Use of Clinical Trial Characteristics to Estimate Costs of New Drug Development." <em>JAMA Network Open</em>, vol. 8, no. 1, Jan. 2025, p. e2453275.</li>
+      <li>Park, Wungki, et al. "Pancreatic Cancer: A Review." <em>JAMA</em>, vol. 326, no. 9, Sept. 2021, p. 851.</li>
+      <li>Rahib, Lola, et al. "Estimated Projection of US Cancer Incidence and Death to 2040." <em>JAMA Network Open</em>, vol. 4, no. 4, Apr. 2021, p. e214708.</li>
+      <li>Raymundo, Diana Pelizzari, et al. "Pharmacological Targeting of IRE1 in Cancer." <em>Trends in Cancer</em>, vol. 6, no. 12, Dec. 2020, pp. 1018–30.</li>
+      <li>Rimawi, Mothaffar F., et al. "Early Efficacy Evaluation of ORIN1001, a First in Class IRE1 Alpha Inhibitor, in Advanced Solid Tumors." <em>Journal of Clinical Oncology</em>, vol. 41, no. 16_suppl, June 2023, p. 1092.</li>
+      <li>Sanches, Mario, et al. "Structure and Mechanism of Action of the Hydroxy-Aryl-Aldehyde Class of IRE1 Endoribonuclease Inhibitors." <em>Nature Communications</em>, vol. 5, no. 1, Aug. 2014, p. 4202.</li>
+      <li>Surveillance, Epidemiology, and End Results (SEER). <em>Cancer StatFacts: Pancreatic Cancer</em>. National Cancer Institute, 2023.</li>
+      <li>Vokinger, Kerstin N., et al. "Analysis of Launch and Postapproval Cancer Drug Pricing, Clinical Benefit, and Policy Implications in the US and Europe." <em>JAMA Oncology</em>, vol. 7, no. 9, Sept. 2021, p. e212026.</li>
+      <li>Walter, Peter, and David Ron. "The Unfolded Protein Response: From Stress Pathway to Homeostatic Regulation." <em>Science</em>, vol. 334, no. 6059, Nov. 2011, pp. 1081–86.</li>
+      <li>Wong, Chi Heem, et al. "Estimation of Clinical Trial Success Rates and Related Parameters." <em>Biostatistics</em>, vol. 20, no. 2, Apr. 2019, pp. 273–86.</li>
+      <li>Zhou, Jiahai, et al. "The Crystal Structure of Human IRE1 Luminal Domain Reveals a Conserved Dimerization Interface Required for Activation of the Unfolded Protein Response." <em>PNAS</em>, vol. 103, no. 39, Sept. 2006, pp. 14343–48.</li>
+    </ul>
+  </section>
+
+  <div class="explore">
+    <p class="eyebrow">KEEP EXPLORING</p>
+    <div class="actions">
+      <a class="button secondary" href="index.html#research">Research ↗</a>
+      <a class="button secondary" href="cv.html">CV ↗</a>
+      <a class="button secondary" href="mailto:darragh.flanders@gmail.com">Contact ↗</a>
+    </div>
+  </div>
+</main>
+
+<footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

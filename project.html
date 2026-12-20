@@ -1,1 +1,46 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research | Darragh Flanders</title><link rel="stylesheet" href="style.css"></head><body><header><nav class="wrap"><a class="brand" href="index.html">DF<span>.</span></a><a href="index.html#research">All research ↗</a></nav></header><main class="wrap section detail" id="detail"></main><footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer><script src="projects.js"></script><script src="main.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a2a43">
+<title>Project | Darragh Flanders</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="project">
+
+<header>
+  <nav class="wrap" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="Darragh Flanders, home">DF<span>.</span></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navlinks">Menu</button>
+
+    <div class="navlinks" id="navlinks">
+      <a href="index.html#home" data-nav="home">Home</a>
+
+      <!-- The dropdown lists are filled in automatically from projects.js -->
+      <div class="has-sub" data-section="research">
+        <a href="index.html#research" data-nav="research">Research</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-research" aria-label="Show research projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-research"></ul>
+      </div>
+
+      <div class="has-sub" data-section="projects">
+        <a href="index.html#projects" data-nav="projects">Projects</a>
+        <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-projects" aria-label="Show projects"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <ul class="sub" id="sub-projects"></ul>
+      </div>
+
+      <a href="cv.html" data-nav="cv">CV</a>
+      <a href="mailto:darragh.flanders@gmail.com">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap section detail" id="detail"></main>
+
+<footer class="wrap"><span>© Darragh Flanders</span><a href="index.html">Home</a></footer>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

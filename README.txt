@@ -1,15 +1,8 @@
-DARRAGH FLANDERS — PORTFOLIO
-Open index.html in a browser after extracting the ZIP. Keep all files together.
+DARRAGH FLANDERS — PORTFOLIO (v14)
+Open index.html in a browser after extracting the ZIP. Keep all files and the `images/` folder together.
 
-FREE PUBLISHING WITH GITHUB PAGES
-1. Create a GitHub account. For the URL darraghflanders.github.io, your username must be darraghflanders (if available).
-2. Create a PUBLIC repository named YOURUSERNAME.github.io.
-3. Upload the contents of this folder (index.html must be at the repository root).
-4. Commit the files. In Settings > Pages, choose Deploy from a branch, main, / (root), Save.
-5. Use the URL shown by GitHub Pages once deployed.
-
-BEFORE PUBLISHING
-Review all research descriptions and numerical observations against your original reports. Illustrations are conceptual, not experimental results. Replace the LinkedIn search URL in index.html with your actual profile URL. Add your resume PDF and professional contact information if desired. Do not publish unpublished lab data without authorization.
-
-EDITING
-index.html: home/about/skills/contact; projects.js: project text and art; style.css: colors and layout. To add a new project, add an object to the projects array with a unique id. No dependencies or build steps required.
+WHAT CHANGED IN THIS VERSION
+- Updated the second About paragraph on `index.html` to your exact summer 2027 biotech internship text.
+- Made the hero hexagonal molecular patterns and background accents more prominent.
+- Upgraded the hero subheading and the full-width email banner (`index.html` & `cv.html`) to a refined editorial serif (`Georgia`) for a more cohesive, professional look.
+- Added an architectural stagger (indented with a crisp ocean-blue vertical accent line) between your name and the subheading/buttons on the home page.
